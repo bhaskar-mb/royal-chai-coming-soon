@@ -1,0 +1,127 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #2b1613, #5b3a29);
+  color: #f5eddc;
+}
+
+/* CENTER */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  padding: 40px 32px;
+  border-radius: 20px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.logo h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 36px;
+  color: gold;
+  letter-spacing: 2px;
+}
+
+.crown {
+  font-size: 30px;
+  color: gold;
+}
+
+/* TEXT */
+.tagline {
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+.description {
+  font-size: 14.5px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+/* LAUNCH */
+.launch {
+  font-weight: 600;
+  color: gold;
+  margin-bottom: 6px;
+}
+
+.countdown {
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+/* FORM */
+.email-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.email-form input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.email-form button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, gold, #caa434);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.email-form button:hover {
+  transform: translateY(-2px);
+}
+
+/* SOCIAL */
+.social-icons a {
+  margin: 0 10px;
+  font-size: 20px;
+  color: #f5eddc;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: gold;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .logo h1 {
+    font-size: 28px;
+  }
+}
